@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capítulo 3 · Dónde participas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #0A1929;
+            --secondary-dark: #1E293B;
+            --card-dark: #2D3748;
+            --text-primary: #F7FAFC;
+            --text-secondary: #CBD5E0;
+            --gradient-primary: linear-gradient(135deg, #00C48C, #2E5BFF);
+            --accent-emerald: #00C48C;
+            --accent-blue: #2E5BFF;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Inter',sans-serif; background:var(--primary-dark); color:var(--text-primary); line-height:1.6; padding:2rem; }
+        .container { max-width:1200px; margin:0 auto; text-align:center; }
+        h1 { font-size:2.5rem; background:var(--gradient-primary); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:1rem; }
+        .back { margin:2rem 0; display:inline-block; color:var(--accent-emerald); text-decoration:none; text-align:left; }
+        .modules-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:2rem; margin:3rem 0; }
+        .card { background:var(--card-dark); border-radius:20px; padding:2rem; border:1px solid rgba(255,255,255,0.05); transition:transform 0.3s; text-decoration:none; color:inherit; display:block; }
+        .card:hover { transform:translateY(-5px); border-color:var(--accent-blue); }
+        .card i { font-size:3rem; margin-bottom:1rem; background:var(--gradient-primary); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+        .card h3 { color:var(--accent-emerald); margin-bottom:0.5rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" class="back"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
+        <h1>Capítulo 3: Dónde participas</h1>
+        <p>Estructuras organizativas, proyectos y planes tácticos.</p>
+        
+        <div class="modules-grid">
+            <a href="oddi.html" class="card">
+                <i class="fas fa-users-cog"></i>
+                <h3>Registro ODDI</h3>
+                <p>Órganos Directivos para la Defensa Integral: comités político, económico, social, orden interno y movilización.</p>
+            </a>
+            <a href="proyecto.html" class="card">
+                <i class="fas fa-project-diagram"></i>
+                <h3>Registro de Proyecto</h3>
+                <p>Gestión completa de proyectos: hitos, presupuesto, equipo, riesgos y entregables.</p>
+            </a>
+            <a href="orden.html" class="card">
+                <i class="fas fa-clipboard-list"></i>
+                <h3>Orden de Operaciones</h3>
+                <p>Planificación táctica de asambleas, misiones, redes de comunicación y mapeo.</p>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

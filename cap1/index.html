@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capítulo 1 · Quién eres · Registro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #0A1929;
+            --secondary-dark: #1E293B;
+            --card-dark: #2D3748;
+            --text-primary: #F7FAFC;
+            --text-secondary: #CBD5E0;
+            --accent-emerald: #00C48C;
+            --accent-blue: #2E5BFF;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Inter',sans-serif; background:var(--primary-dark); color:var(--text-primary); line-height:1.6; padding:2rem; }
+        .container { max-width:1200px; margin:0 auto; }
+        h1 { font-size:2.5rem; background:linear-gradient(135deg, #00C48C, #2E5BFF); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:1rem; }
+        .card { background:var(--card-dark); border-radius:20px; padding:2rem; margin:2rem 0; border:1px solid rgba(255,255,255,0.05); }
+        table { width:100%; border-collapse:collapse; margin:1rem 0; }
+        th, td { padding:0.75rem; text-align:left; border-bottom:1px solid rgba(255,255,255,0.1); }
+        th { color:var(--accent-emerald); font-weight:600; }
+        .chip { display:inline-block; padding:0.3rem 1rem; border-radius:20px; background:rgba(46,91,255,0.1); color:var(--accent-blue); border:1px solid rgba(46,91,255,0.3); margin:0.25rem; }
+        .back { margin:2rem 0; display:inline-block; color:var(--accent-emerald); text-decoration:none; }
+        .back:hover { text-decoration:underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" class="back"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
+        <h1>Capítulo 1: Quién eres</h1>
+        <p class="chip">Hoja: Registro</p>
+        <p>Datos de identificación y ubicación de cada persona que ingresa al sistema.</p>
+        
+        <div class="card">
+            <h2 style="color:var(--accent-emerald); margin-bottom:1rem;">Campos de la hoja</h2>
+            <table>
+                <tr><th>Campo</th><th>Descripción</th></tr>
+                <tr><td>Cédula</td><td>Número de identificación único</td></tr>
+                <tr><td>Nombre</td><td>Primer nombre</td></tr>
+                <tr><td>Apellido</td><td>Primer apellido</td></tr>
+                <tr><td>Correo</td><td>Correo electrónico</td></tr>
+                <tr><td>Teléfono</td><td>Número de contacto</td></tr>
+                <tr><td>Fecha de Nacimiento</td><td>dd/mm/aaaa</td></tr>
+                <tr><td>Sexo</td><td>Masculino / Femenino</td></tr>
+                <tr><td>Fecha de Registro</td><td>Fecha y hora de registro</td></tr>
+                <tr><td>Estado</td><td>Estado de residencia</td></tr>
+                <tr><td>Municipio</td><td>Municipio de residencia</td></tr>
+                <tr><td>Parroquia</td><td>Parroquia de residencia</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2 style="color:var(--accent-emerald); margin-bottom:1rem;">Ejemplo de registro</h2>
+            <table>
+                <tr><th>Cédula</th><td>5964271</td></tr>
+                <tr><th>Nombre</th><td>Félix</td></tr>
+                <tr><th>Apellido</th><td>Alcalá</td></tr>
+                <tr><th>Correo</th><td>alcalafelix31@gmail.com</td></tr>
+                <tr><th>Teléfono</th><td>4142732736</td></tr>
+                <tr><th>Fecha Nacimiento</th><td>28/11/1958</td></tr>
+                <tr><th>Sexo</th><td>Masculino</td></tr>
+                <tr><th>Fecha Registro</th><td>45854,0452 (formato Excel)</td></tr>
+                <tr><th>Estado</th><td>Distrito Capital</td></tr>
+                <tr><th>Municipio</th><td>Libertador</td></tr>
+                <tr><th>Parroquia</th><td>San Agustín</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2 style="color:var(--accent-emerald); margin-bottom:1rem;">Estadísticas rápidas</h2>
+            <p><strong>Total registros:</strong> 67</p>
+            <p><strong>Hombres:</strong> 41 | <strong>Mujeres:</strong> 26</p>
+            <p><strong>Edad promedio:</strong> 57 años</p>
+        </div>
+    </div>
+</body>
+</html>

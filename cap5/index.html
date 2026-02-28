@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capítulo 5 · Gráfico Analítico</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #0A1929;
+            --secondary-dark: #1E293B;
+            --card-dark: #2D3748;
+            --text-primary: #F7FAFC;
+            --text-secondary: #CBD5E0;
+            --accent-emerald: #00C48C;
+            --accent-blue: #2E5BFF;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Inter',sans-serif; background:var(--primary-dark); color:var(--text-primary); line-height:1.6; padding:2rem; }
+        .container { max-width:1200px; margin:0 auto; text-align:center; }
+        h1 { font-size:2.5rem; background:linear-gradient(135deg, #00C48C, #2E5BFF); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+        .card { background:var(--card-dark); border-radius:20px; padding:2rem; margin:2rem 0; border:1px solid rgba(255,255,255,0.05); }
+        .back { margin:2rem 0; display:inline-block; color:var(--accent-emerald); text-decoration:none; }
+        .metric { font-size:3rem; font-weight:700; background:linear-gradient(135deg, #00C48C, #2E5BFF); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+        .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:1.5rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" class="back"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
+        <h1>Capítulo 5: Resultados y métricas</h1>
+        <p class="chip">Hoja: Gráfico Analítico</p>
+
+        <div class="grid">
+            <div class="card">
+                <div class="metric">67</div>
+                <p>Total registrados</p>
+            </div>
+            <div class="card">
+                <div class="metric">41</div>
+                <p>Sexo Masculino</p>
+            </div>
+            <div class="card">
+                <div class="metric">26</div>
+                <p>Sexo Femenino</p>
+            </div>
+            <div class="card">
+                <div class="metric">57</div>
+                <p>Edad promedio</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2 style="color:var(--accent-emerald);">Totales por hoja</h2>
+            <table style="width:auto; margin:0 auto;">
+                <tr><th>Hoja</th><th>Registros</th></tr>
+                <tr><td>Registro</td><td>67</td></tr>
+                <tr><td>Interés</td><td>—</td></tr>
+                <tr><td>Asistencia</td><td>—</td></tr>
+                <tr><td>ODDI</td><td>—</td></tr>
+                <tr><td>Proyecto</td><td>—</td></tr>
+                <tr><td>Orden</td><td>—</td></tr>
+            </table>
+            <p style="margin-top:1rem; color:var(--text-secondary);">(Los totales específicos por hoja se actualizan dinámicamente en la hoja de cálculo)</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capítulo 2 · Qué quieres hacer · Interés</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #0A1929;
+            --secondary-dark: #1E293B;
+            --card-dark: #2D3748;
+            --text-primary: #F7FAFC;
+            --text-secondary: #CBD5E0;
+            --accent-emerald: #00C48C;
+            --accent-blue: #2E5BFF;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Inter',sans-serif; background:var(--primary-dark); color:var(--text-primary); line-height:1.6; padding:2rem; }
+        .container { max-width:1200px; margin:0 auto; }
+        h1 { font-size:2.5rem; background:linear-gradient(135deg, #00C48C, #2E5BFF); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:1rem; }
+        .card { background:var(--card-dark); border-radius:20px; padding:2rem; margin:2rem 0; border:1px solid rgba(255,255,255,0.05); }
+        .chip { display:inline-block; padding:0.3rem 1rem; border-radius:20px; background:rgba(46,91,255,0.1); color:var(--accent-blue); border:1px solid rgba(46,91,255,0.3); margin:0.25rem; }
+        .back { margin:2rem 0; display:inline-block; color:var(--accent-emerald); text-decoration:none; }
+        .back:hover { text-decoration:underline; }
+        ul { list-style-type: none; padding-left:0; }
+        li { margin:0.5rem 0; padding:0.5rem; background:rgba(0,0,0,0.2); border-radius:8px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" class="back"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
+        <h1>Capítulo 2: Qué quieres hacer</h1>
+        <p class="chip">Hoja: Interés</p>
+        <p>Selección del vínculo o área de acción, con campos dinámicos según la opción elegida.</p>
+        
+        <div class="card">
+            <h2 style="color:var(--accent-emerald); margin-bottom:1rem;">Campos comunes</h2>
+            <p>Hereda todos los campos de la hoja Registro más los siguientes:</p>
+            <ul>
+                <li><strong>Interés:</strong> Comuna, Fundación, Curso, Empresa, Organizaciones, Consejo Comunal, etc.</li>
+                <li><strong>Campos dinámicos según interés:</strong></li>
+                <ul style="margin-left:2rem;">
+                    <li><strong>Comuna:</strong> Comuna, Nueva Comuna, Residencia, Apto</li>
+                    <li><strong>Fundación:</strong> Fundación, Objetivo</li>
+                    <li><strong>Cursos:</strong> Cursos</li>
+                    <li><strong>Empresa:</strong> Empresa</li>
+                    <li><strong>Consejo Comunal:</strong> Consejo Comunal, Nuevo Consejo</li>
+                    <li><strong>Y además:</strong> Términos, Interesado Cursos, Organizaciones, Identidad Caribe, Comentario</li>
+                </ul>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2 style="color:var(--accent-emerald); margin-bottom:1rem;">Ejemplo (Interés: Comuna)</h2>
+            <p><strong>Cédula:</strong> 5964271 · Félix Alcalá</p>
+            <p><strong>Interés:</strong> Comuna</p>
+            <p><strong>Comuna:</strong> Parque Central</p>
+            <p><strong>Residencia:</strong> Anauco</p>
+            <p><strong>Apto:</strong> OF212</p>
+            <p><strong>Comentario:</strong> (vacío)</p>
+        </div>
+    </div>
+</body>
+</html>
